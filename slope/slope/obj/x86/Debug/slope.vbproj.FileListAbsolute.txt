@@ -1,0 +1,16 @@
+C:\Users\Debby\AppData\Local\Temporary Projects\slope\bin\Debug\slope.exe
+C:\Users\Debby\AppData\Local\Temporary Projects\slope\bin\Debug\slope.pdb
+C:\Users\Debby\AppData\Local\Temporary Projects\slope\bin\Debug\slope.xml
+C:\Users\Debby\AppData\Local\Temporary Projects\slope\obj\x86\Debug\slope.Resources.resources
+C:\Users\Debby\AppData\Local\Temporary Projects\slope\obj\x86\Debug\slope.vbproj.GenerateResource.Cache
+C:\Users\Debby\AppData\Local\Temporary Projects\slope\obj\x86\Debug\slope.exe
+C:\Users\Debby\AppData\Local\Temporary Projects\slope\obj\x86\Debug\slope.xml
+C:\Users\Debby\AppData\Local\Temporary Projects\slope\obj\x86\Debug\slope.pdb
+C:\Users\Debby\onedrive\documents\visual studio 2010\Projects\slope\slope\obj\x86\Debug\slope.exe
+C:\Users\Debby\onedrive\documents\visual studio 2010\Projects\slope\slope\obj\x86\Debug\slope.xml
+C:\Users\Debby\onedrive\documents\visual studio 2010\Projects\slope\slope\obj\x86\Debug\slope.pdb
+C:\Users\Debby\OneDrive\Documents\Visual Studio 2010\Projects\slope\slope\bin\Debug\slope.exe
+C:\Users\Debby\OneDrive\Documents\Visual Studio 2010\Projects\slope\slope\bin\Debug\slope.pdb
+C:\Users\Debby\OneDrive\Documents\Visual Studio 2010\Projects\slope\slope\bin\Debug\slope.xml
+C:\Users\Debby\OneDrive\Documents\Visual Studio 2010\Projects\slope\slope\obj\x86\Debug\slope.Resources.resources
+C:\Users\Debby\OneDrive\Documents\Visual Studio 2010\Projects\slope\slope\obj\x86\Debug\slope.vbproj.GenerateResource.Cache

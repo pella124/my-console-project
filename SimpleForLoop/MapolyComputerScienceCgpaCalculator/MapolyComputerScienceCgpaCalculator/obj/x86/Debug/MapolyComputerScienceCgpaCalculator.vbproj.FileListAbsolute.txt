@@ -1,0 +1,8 @@
+C:\Users\Debby\OneDrive\Documents\Visual Studio 2010\Projects\MapolyComputerScienceCgpaCalculator\MapolyComputerScienceCgpaCalculator\bin\Debug\MapolyComputerScienceCgpaCalculator.exe
+C:\Users\Debby\OneDrive\Documents\Visual Studio 2010\Projects\MapolyComputerScienceCgpaCalculator\MapolyComputerScienceCgpaCalculator\bin\Debug\MapolyComputerScienceCgpaCalculator.pdb
+C:\Users\Debby\OneDrive\Documents\Visual Studio 2010\Projects\MapolyComputerScienceCgpaCalculator\MapolyComputerScienceCgpaCalculator\bin\Debug\MapolyComputerScienceCgpaCalculator.xml
+C:\Users\Debby\OneDrive\Documents\Visual Studio 2010\Projects\MapolyComputerScienceCgpaCalculator\MapolyComputerScienceCgpaCalculator\obj\x86\Debug\MapolyComputerScienceCgpaCalculator.Resources.resources
+C:\Users\Debby\OneDrive\Documents\Visual Studio 2010\Projects\MapolyComputerScienceCgpaCalculator\MapolyComputerScienceCgpaCalculator\obj\x86\Debug\MapolyComputerScienceCgpaCalculator.vbproj.GenerateResource.Cache
+C:\Users\Debby\OneDrive\Documents\Visual Studio 2010\Projects\MapolyComputerScienceCgpaCalculator\MapolyComputerScienceCgpaCalculator\obj\x86\Debug\MapolyComputerScienceCgpaCalculator.exe
+C:\Users\Debby\OneDrive\Documents\Visual Studio 2010\Projects\MapolyComputerScienceCgpaCalculator\MapolyComputerScienceCgpaCalculator\obj\x86\Debug\MapolyComputerScienceCgpaCalculator.xml
+C:\Users\Debby\OneDrive\Documents\Visual Studio 2010\Projects\MapolyComputerScienceCgpaCalculator\MapolyComputerScienceCgpaCalculator\obj\x86\Debug\MapolyComputerScienceCgpaCalculator.pdb

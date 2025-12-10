@@ -1,0 +1,20 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "4RealGlobalCaculator", "4RealGlobalCaculator\4RealGlobalCaculator.vbproj", "{2B338118-393F-4ED5-9C57-AC813D3515D5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x86 = Debug|x86
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2B338118-393F-4ED5-9C57-AC813D3515D5}.Debug|x86.ActiveCfg = Debug|x86
+		{2B338118-393F-4ED5-9C57-AC813D3515D5}.Debug|x86.Build.0 = Debug|x86
+		{2B338118-393F-4ED5-9C57-AC813D3515D5}.Release|x86.ActiveCfg = Release|x86
+		{2B338118-393F-4ED5-9C57-AC813D3515D5}.Release|x86.Build.0 = Release|x86
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

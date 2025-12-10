@@ -1,0 +1,16 @@
+C:\Users\Debby\AppData\Local\Temporary Projects\SimpleWhileLoop\bin\Debug\SimpleWhileLoop.exe
+C:\Users\Debby\AppData\Local\Temporary Projects\SimpleWhileLoop\bin\Debug\SimpleWhileLoop.pdb
+C:\Users\Debby\AppData\Local\Temporary Projects\SimpleWhileLoop\bin\Debug\SimpleWhileLoop.xml
+C:\Users\Debby\AppData\Local\Temporary Projects\SimpleWhileLoop\obj\x86\Debug\SimpleWhileLoop.Resources.resources
+C:\Users\Debby\AppData\Local\Temporary Projects\SimpleWhileLoop\obj\x86\Debug\SimpleWhileLoop.vbproj.GenerateResource.Cache
+C:\Users\Debby\AppData\Local\Temporary Projects\SimpleWhileLoop\obj\x86\Debug\SimpleWhileLoop.exe
+C:\Users\Debby\AppData\Local\Temporary Projects\SimpleWhileLoop\obj\x86\Debug\SimpleWhileLoop.xml
+C:\Users\Debby\AppData\Local\Temporary Projects\SimpleWhileLoop\obj\x86\Debug\SimpleWhileLoop.pdb
+C:\Users\Debby\onedrive\documents\visual studio 2010\Projects\SimpleWhileLoop\SimpleWhileLoop\obj\x86\Debug\SimpleWhileLoop.exe
+C:\Users\Debby\onedrive\documents\visual studio 2010\Projects\SimpleWhileLoop\SimpleWhileLoop\obj\x86\Debug\SimpleWhileLoop.xml
+C:\Users\Debby\onedrive\documents\visual studio 2010\Projects\SimpleWhileLoop\SimpleWhileLoop\obj\x86\Debug\SimpleWhileLoop.pdb
+C:\Users\Debby\OneDrive\Documents\Visual Studio 2010\Projects\SimpleWhileLoop\SimpleWhileLoop\bin\Debug\SimpleWhileLoop.exe
+C:\Users\Debby\OneDrive\Documents\Visual Studio 2010\Projects\SimpleWhileLoop\SimpleWhileLoop\bin\Debug\SimpleWhileLoop.pdb
+C:\Users\Debby\OneDrive\Documents\Visual Studio 2010\Projects\SimpleWhileLoop\SimpleWhileLoop\bin\Debug\SimpleWhileLoop.xml
+C:\Users\Debby\OneDrive\Documents\Visual Studio 2010\Projects\SimpleWhileLoop\SimpleWhileLoop\obj\x86\Debug\SimpleWhileLoop.Resources.resources
+C:\Users\Debby\OneDrive\Documents\Visual Studio 2010\Projects\SimpleWhileLoop\SimpleWhileLoop\obj\x86\Debug\SimpleWhileLoop.vbproj.GenerateResource.Cache

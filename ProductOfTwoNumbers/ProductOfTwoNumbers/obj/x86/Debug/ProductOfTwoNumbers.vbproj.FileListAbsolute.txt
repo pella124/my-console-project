@@ -1,0 +1,8 @@
+C:\Users\Debby\OneDrive\Documents\Visual Studio 2010\Projects\ProductOfTwoNumbers\ProductOfTwoNumbers\bin\Debug\ProductOfTwoNumbers.exe
+C:\Users\Debby\OneDrive\Documents\Visual Studio 2010\Projects\ProductOfTwoNumbers\ProductOfTwoNumbers\bin\Debug\ProductOfTwoNumbers.pdb
+C:\Users\Debby\OneDrive\Documents\Visual Studio 2010\Projects\ProductOfTwoNumbers\ProductOfTwoNumbers\bin\Debug\ProductOfTwoNumbers.xml
+C:\Users\Debby\OneDrive\Documents\Visual Studio 2010\Projects\ProductOfTwoNumbers\ProductOfTwoNumbers\obj\x86\Debug\ProductOfTwoNumbers.Resources.resources
+C:\Users\Debby\OneDrive\Documents\Visual Studio 2010\Projects\ProductOfTwoNumbers\ProductOfTwoNumbers\obj\x86\Debug\ProductOfTwoNumbers.vbproj.GenerateResource.Cache
+C:\Users\Debby\OneDrive\Documents\Visual Studio 2010\Projects\ProductOfTwoNumbers\ProductOfTwoNumbers\obj\x86\Debug\ProductOfTwoNumbers.exe
+C:\Users\Debby\OneDrive\Documents\Visual Studio 2010\Projects\ProductOfTwoNumbers\ProductOfTwoNumbers\obj\x86\Debug\ProductOfTwoNumbers.xml
+C:\Users\Debby\OneDrive\Documents\Visual Studio 2010\Projects\ProductOfTwoNumbers\ProductOfTwoNumbers\obj\x86\Debug\ProductOfTwoNumbers.pdb

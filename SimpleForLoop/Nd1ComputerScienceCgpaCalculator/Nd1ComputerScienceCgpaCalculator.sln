@@ -1,0 +1,20 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "Nd1ComputerScienceCgpaCalculator", "Nd1ComputerScienceCgpaCalculator\Nd1ComputerScienceCgpaCalculator.vbproj", "{E8DCD6D3-9877-4618-8F54-3D7AD41B7134}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x86 = Debug|x86
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E8DCD6D3-9877-4618-8F54-3D7AD41B7134}.Debug|x86.ActiveCfg = Debug|x86
+		{E8DCD6D3-9877-4618-8F54-3D7AD41B7134}.Debug|x86.Build.0 = Debug|x86
+		{E8DCD6D3-9877-4618-8F54-3D7AD41B7134}.Release|x86.ActiveCfg = Release|x86
+		{E8DCD6D3-9877-4618-8F54-3D7AD41B7134}.Release|x86.Build.0 = Release|x86
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

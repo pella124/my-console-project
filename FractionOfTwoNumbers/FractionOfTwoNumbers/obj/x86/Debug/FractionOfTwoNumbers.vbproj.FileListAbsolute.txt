@@ -1,0 +1,11 @@
+C:\Users\Debby\AppData\Local\Temporary Projects\FractionOfTwoNumbers\bin\Debug\FractionOfTwoNumbers.exe
+C:\Users\Debby\AppData\Local\Temporary Projects\FractionOfTwoNumbers\bin\Debug\FractionOfTwoNumbers.pdb
+C:\Users\Debby\AppData\Local\Temporary Projects\FractionOfTwoNumbers\bin\Debug\FractionOfTwoNumbers.xml
+C:\Users\Debby\AppData\Local\Temporary Projects\FractionOfTwoNumbers\obj\x86\Debug\FractionOfTwoNumbers.Resources.resources
+C:\Users\Debby\AppData\Local\Temporary Projects\FractionOfTwoNumbers\obj\x86\Debug\FractionOfTwoNumbers.vbproj.GenerateResource.Cache
+C:\Users\Debby\AppData\Local\Temporary Projects\FractionOfTwoNumbers\obj\x86\Debug\FractionOfTwoNumbers.exe
+C:\Users\Debby\AppData\Local\Temporary Projects\FractionOfTwoNumbers\obj\x86\Debug\FractionOfTwoNumbers.xml
+C:\Users\Debby\AppData\Local\Temporary Projects\FractionOfTwoNumbers\obj\x86\Debug\FractionOfTwoNumbers.pdb
+C:\Users\Debby\OneDrive\Documents\Visual Studio 2010\Projects\FractionOfTwoNumbers\FractionOfTwoNumbers\obj\x86\Debug\FractionOfTwoNumbers.exe
+C:\Users\Debby\OneDrive\Documents\Visual Studio 2010\Projects\FractionOfTwoNumbers\FractionOfTwoNumbers\obj\x86\Debug\FractionOfTwoNumbers.xml
+C:\Users\Debby\OneDrive\Documents\Visual Studio 2010\Projects\FractionOfTwoNumbers\FractionOfTwoNumbers\obj\x86\Debug\FractionOfTwoNumbers.pdb

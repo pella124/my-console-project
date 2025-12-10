@@ -1,0 +1,16 @@
+C:\Users\Debby\AppData\Local\Temporary Projects\Nd1ComputerScienceCgpaCalculator\bin\Debug\Nd1ComputerScienceCgpaCalculator.exe
+C:\Users\Debby\AppData\Local\Temporary Projects\Nd1ComputerScienceCgpaCalculator\bin\Debug\Nd1ComputerScienceCgpaCalculator.pdb
+C:\Users\Debby\AppData\Local\Temporary Projects\Nd1ComputerScienceCgpaCalculator\bin\Debug\Nd1ComputerScienceCgpaCalculator.xml
+C:\Users\Debby\AppData\Local\Temporary Projects\Nd1ComputerScienceCgpaCalculator\obj\x86\Debug\Nd1ComputerScienceCgpaCalculator.Resources.resources
+C:\Users\Debby\AppData\Local\Temporary Projects\Nd1ComputerScienceCgpaCalculator\obj\x86\Debug\Nd1ComputerScienceCgpaCalculator.vbproj.GenerateResource.Cache
+C:\Users\Debby\AppData\Local\Temporary Projects\Nd1ComputerScienceCgpaCalculator\obj\x86\Debug\Nd1ComputerScienceCgpaCalculator.exe
+C:\Users\Debby\AppData\Local\Temporary Projects\Nd1ComputerScienceCgpaCalculator\obj\x86\Debug\Nd1ComputerScienceCgpaCalculator.xml
+C:\Users\Debby\AppData\Local\Temporary Projects\Nd1ComputerScienceCgpaCalculator\obj\x86\Debug\Nd1ComputerScienceCgpaCalculator.pdb
+C:\Users\Debby\onedrive\documents\visual studio 2010\Projects\Nd1ComputerScienceCgpaCalculator\Nd1ComputerScienceCgpaCalculator\obj\x86\Debug\Nd1ComputerScienceCgpaCalculator.exe
+C:\Users\Debby\onedrive\documents\visual studio 2010\Projects\Nd1ComputerScienceCgpaCalculator\Nd1ComputerScienceCgpaCalculator\obj\x86\Debug\Nd1ComputerScienceCgpaCalculator.xml
+C:\Users\Debby\onedrive\documents\visual studio 2010\Projects\Nd1ComputerScienceCgpaCalculator\Nd1ComputerScienceCgpaCalculator\obj\x86\Debug\Nd1ComputerScienceCgpaCalculator.pdb
+C:\Users\Debby\OneDrive\Documents\Visual Studio 2010\Projects\Nd1ComputerScienceCgpaCalculator\Nd1ComputerScienceCgpaCalculator\bin\Debug\Nd1ComputerScienceCgpaCalculator.exe
+C:\Users\Debby\OneDrive\Documents\Visual Studio 2010\Projects\Nd1ComputerScienceCgpaCalculator\Nd1ComputerScienceCgpaCalculator\bin\Debug\Nd1ComputerScienceCgpaCalculator.pdb
+C:\Users\Debby\OneDrive\Documents\Visual Studio 2010\Projects\Nd1ComputerScienceCgpaCalculator\Nd1ComputerScienceCgpaCalculator\bin\Debug\Nd1ComputerScienceCgpaCalculator.xml
+C:\Users\Debby\OneDrive\Documents\Visual Studio 2010\Projects\Nd1ComputerScienceCgpaCalculator\Nd1ComputerScienceCgpaCalculator\obj\x86\Debug\Nd1ComputerScienceCgpaCalculator.Resources.resources
+C:\Users\Debby\OneDrive\Documents\Visual Studio 2010\Projects\Nd1ComputerScienceCgpaCalculator\Nd1ComputerScienceCgpaCalculator\obj\x86\Debug\Nd1ComputerScienceCgpaCalculator.vbproj.GenerateResource.Cache

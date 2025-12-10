@@ -1,0 +1,16 @@
+C:\Users\Debby\AppData\Local\Temporary Projects\PrinceOf50Mangos\bin\Debug\PrinceOf50Mangos.exe
+C:\Users\Debby\AppData\Local\Temporary Projects\PrinceOf50Mangos\bin\Debug\PrinceOf50Mangos.pdb
+C:\Users\Debby\AppData\Local\Temporary Projects\PrinceOf50Mangos\bin\Debug\PrinceOf50Mangos.xml
+C:\Users\Debby\AppData\Local\Temporary Projects\PrinceOf50Mangos\obj\x86\Debug\PrinceOf50Mangos.Resources.resources
+C:\Users\Debby\AppData\Local\Temporary Projects\PrinceOf50Mangos\obj\x86\Debug\PrinceOf50Mangos.vbproj.GenerateResource.Cache
+C:\Users\Debby\AppData\Local\Temporary Projects\PrinceOf50Mangos\obj\x86\Debug\PrinceOf50Mangos.exe
+C:\Users\Debby\AppData\Local\Temporary Projects\PrinceOf50Mangos\obj\x86\Debug\PrinceOf50Mangos.xml
+C:\Users\Debby\AppData\Local\Temporary Projects\PrinceOf50Mangos\obj\x86\Debug\PrinceOf50Mangos.pdb
+C:\Users\Debby\onedrive\documents\visual studio 2010\Projects\PrinceOf50Mangos\PrinceOf50Mangos\obj\x86\Debug\PrinceOf50Mangos.exe
+C:\Users\Debby\onedrive\documents\visual studio 2010\Projects\PrinceOf50Mangos\PrinceOf50Mangos\obj\x86\Debug\PrinceOf50Mangos.xml
+C:\Users\Debby\onedrive\documents\visual studio 2010\Projects\PrinceOf50Mangos\PrinceOf50Mangos\obj\x86\Debug\PrinceOf50Mangos.pdb
+C:\Users\Debby\OneDrive\Documents\Visual Studio 2010\Projects\PrinceOf50Mangos\PrinceOf50Mangos\bin\Debug\PrinceOf50Mangos.exe
+C:\Users\Debby\OneDrive\Documents\Visual Studio 2010\Projects\PrinceOf50Mangos\PrinceOf50Mangos\bin\Debug\PrinceOf50Mangos.pdb
+C:\Users\Debby\OneDrive\Documents\Visual Studio 2010\Projects\PrinceOf50Mangos\PrinceOf50Mangos\bin\Debug\PrinceOf50Mangos.xml
+C:\Users\Debby\OneDrive\Documents\Visual Studio 2010\Projects\PrinceOf50Mangos\PrinceOf50Mangos\obj\x86\Debug\PrinceOf50Mangos.Resources.resources
+C:\Users\Debby\OneDrive\Documents\Visual Studio 2010\Projects\PrinceOf50Mangos\PrinceOf50Mangos\obj\x86\Debug\PrinceOf50Mangos.vbproj.GenerateResource.Cache

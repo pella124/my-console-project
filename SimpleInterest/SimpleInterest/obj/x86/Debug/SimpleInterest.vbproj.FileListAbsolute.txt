@@ -1,0 +1,16 @@
+C:\Users\Debby\AppData\Local\Temporary Projects\SimpleInterest\bin\Debug\SimpleInterest.exe
+C:\Users\Debby\AppData\Local\Temporary Projects\SimpleInterest\bin\Debug\SimpleInterest.pdb
+C:\Users\Debby\AppData\Local\Temporary Projects\SimpleInterest\bin\Debug\SimpleInterest.xml
+C:\Users\Debby\AppData\Local\Temporary Projects\SimpleInterest\obj\x86\Debug\SimpleInterest.Resources.resources
+C:\Users\Debby\AppData\Local\Temporary Projects\SimpleInterest\obj\x86\Debug\SimpleInterest.vbproj.GenerateResource.Cache
+C:\Users\Debby\AppData\Local\Temporary Projects\SimpleInterest\obj\x86\Debug\SimpleInterest.exe
+C:\Users\Debby\AppData\Local\Temporary Projects\SimpleInterest\obj\x86\Debug\SimpleInterest.xml
+C:\Users\Debby\AppData\Local\Temporary Projects\SimpleInterest\obj\x86\Debug\SimpleInterest.pdb
+C:\Users\Debby\onedrive\documents\visual studio 2010\Projects\SimpleInterest\SimpleInterest\obj\x86\Debug\SimpleInterest.exe
+C:\Users\Debby\onedrive\documents\visual studio 2010\Projects\SimpleInterest\SimpleInterest\obj\x86\Debug\SimpleInterest.xml
+C:\Users\Debby\onedrive\documents\visual studio 2010\Projects\SimpleInterest\SimpleInterest\obj\x86\Debug\SimpleInterest.pdb
+C:\Users\Debby\OneDrive\Documents\Visual Studio 2010\Projects\SimpleInterest\SimpleInterest\bin\Debug\SimpleInterest.exe
+C:\Users\Debby\OneDrive\Documents\Visual Studio 2010\Projects\SimpleInterest\SimpleInterest\bin\Debug\SimpleInterest.pdb
+C:\Users\Debby\OneDrive\Documents\Visual Studio 2010\Projects\SimpleInterest\SimpleInterest\bin\Debug\SimpleInterest.xml
+C:\Users\Debby\OneDrive\Documents\Visual Studio 2010\Projects\SimpleInterest\SimpleInterest\obj\x86\Debug\SimpleInterest.Resources.resources
+C:\Users\Debby\OneDrive\Documents\Visual Studio 2010\Projects\SimpleInterest\SimpleInterest\obj\x86\Debug\SimpleInterest.vbproj.GenerateResource.Cache

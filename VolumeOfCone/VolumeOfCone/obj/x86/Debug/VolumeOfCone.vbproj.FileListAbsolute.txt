@@ -1,0 +1,11 @@
+C:\Users\Debby\AppData\Local\Temporary Projects\VolumeOfCone\bin\Debug\VolumeOfCone.exe
+C:\Users\Debby\AppData\Local\Temporary Projects\VolumeOfCone\bin\Debug\VolumeOfCone.pdb
+C:\Users\Debby\AppData\Local\Temporary Projects\VolumeOfCone\bin\Debug\VolumeOfCone.xml
+C:\Users\Debby\AppData\Local\Temporary Projects\VolumeOfCone\obj\x86\Debug\VolumeOfCone.Resources.resources
+C:\Users\Debby\AppData\Local\Temporary Projects\VolumeOfCone\obj\x86\Debug\VolumeOfCone.vbproj.GenerateResource.Cache
+C:\Users\Debby\AppData\Local\Temporary Projects\VolumeOfCone\obj\x86\Debug\VolumeOfCone.exe
+C:\Users\Debby\AppData\Local\Temporary Projects\VolumeOfCone\obj\x86\Debug\VolumeOfCone.xml
+C:\Users\Debby\AppData\Local\Temporary Projects\VolumeOfCone\obj\x86\Debug\VolumeOfCone.pdb
+C:\Users\Debby\onedrive\documents\visual studio 2010\Projects\VolumeOfCone\VolumeOfCone\obj\x86\Debug\VolumeOfCone.exe
+C:\Users\Debby\onedrive\documents\visual studio 2010\Projects\VolumeOfCone\VolumeOfCone\obj\x86\Debug\VolumeOfCone.xml
+C:\Users\Debby\onedrive\documents\visual studio 2010\Projects\VolumeOfCone\VolumeOfCone\obj\x86\Debug\VolumeOfCone.pdb

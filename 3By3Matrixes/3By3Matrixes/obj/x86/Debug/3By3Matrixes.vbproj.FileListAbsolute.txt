@@ -1,0 +1,16 @@
+C:\Users\Debby\AppData\Local\Temporary Projects\3By3Matrixes\obj\x86\Debug\_3By3Matrixes.Resources.resources
+C:\Users\Debby\AppData\Local\Temporary Projects\3By3Matrixes\obj\x86\Debug\3By3Matrixes.vbproj.GenerateResource.Cache
+C:\Users\Debby\AppData\Local\Temporary Projects\3By3Matrixes\bin\Debug\3By3Matrixes.exe
+C:\Users\Debby\AppData\Local\Temporary Projects\3By3Matrixes\bin\Debug\3By3Matrixes.pdb
+C:\Users\Debby\AppData\Local\Temporary Projects\3By3Matrixes\bin\Debug\3By3Matrixes.xml
+C:\Users\Debby\AppData\Local\Temporary Projects\3By3Matrixes\obj\x86\Debug\3By3Matrixes.exe
+C:\Users\Debby\AppData\Local\Temporary Projects\3By3Matrixes\obj\x86\Debug\3By3Matrixes.xml
+C:\Users\Debby\AppData\Local\Temporary Projects\3By3Matrixes\obj\x86\Debug\3By3Matrixes.pdb
+C:\Users\Debby\onedrive\documents\visual studio 2010\Projects\3By3Matrixes\3By3Matrixes\obj\x86\Debug\3By3Matrixes.exe
+C:\Users\Debby\onedrive\documents\visual studio 2010\Projects\3By3Matrixes\3By3Matrixes\obj\x86\Debug\3By3Matrixes.xml
+C:\Users\Debby\onedrive\documents\visual studio 2010\Projects\3By3Matrixes\3By3Matrixes\obj\x86\Debug\3By3Matrixes.pdb
+C:\Users\Debby\onedrive\documents\visual studio 2010\Projects\3By3Matrixes\3By3Matrixes\bin\Debug\3By3Matrixes.exe
+C:\Users\Debby\onedrive\documents\visual studio 2010\Projects\3By3Matrixes\3By3Matrixes\bin\Debug\3By3Matrixes.pdb
+C:\Users\Debby\onedrive\documents\visual studio 2010\Projects\3By3Matrixes\3By3Matrixes\bin\Debug\3By3Matrixes.xml
+C:\Users\Debby\onedrive\documents\visual studio 2010\Projects\3By3Matrixes\3By3Matrixes\obj\x86\Debug\_3By3Matrixes.Resources.resources
+C:\Users\Debby\onedrive\documents\visual studio 2010\Projects\3By3Matrixes\3By3Matrixes\obj\x86\Debug\3By3Matrixes.vbproj.GenerateResource.Cache

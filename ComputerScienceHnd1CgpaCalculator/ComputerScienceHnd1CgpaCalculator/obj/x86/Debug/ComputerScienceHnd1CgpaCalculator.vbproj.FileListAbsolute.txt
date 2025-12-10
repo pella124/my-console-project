@@ -1,0 +1,8 @@
+C:\Users\Debby\onedrive\documents\visual studio 2010\Projects\ComputerScienceHnd1CgpaCalculator\ComputerScienceHnd1CgpaCalculator\bin\Debug\ComputerScienceHnd1CgpaCalculator.exe
+C:\Users\Debby\onedrive\documents\visual studio 2010\Projects\ComputerScienceHnd1CgpaCalculator\ComputerScienceHnd1CgpaCalculator\bin\Debug\ComputerScienceHnd1CgpaCalculator.pdb
+C:\Users\Debby\onedrive\documents\visual studio 2010\Projects\ComputerScienceHnd1CgpaCalculator\ComputerScienceHnd1CgpaCalculator\bin\Debug\ComputerScienceHnd1CgpaCalculator.xml
+C:\Users\Debby\onedrive\documents\visual studio 2010\Projects\ComputerScienceHnd1CgpaCalculator\ComputerScienceHnd1CgpaCalculator\obj\x86\Debug\ComputerScienceHnd1CgpaCalculator.Resources.resources
+C:\Users\Debby\onedrive\documents\visual studio 2010\Projects\ComputerScienceHnd1CgpaCalculator\ComputerScienceHnd1CgpaCalculator\obj\x86\Debug\ComputerScienceHnd1CgpaCalculator.vbproj.GenerateResource.Cache
+C:\Users\Debby\onedrive\documents\visual studio 2010\Projects\ComputerScienceHnd1CgpaCalculator\ComputerScienceHnd1CgpaCalculator\obj\x86\Debug\ComputerScienceHnd1CgpaCalculator.exe
+C:\Users\Debby\onedrive\documents\visual studio 2010\Projects\ComputerScienceHnd1CgpaCalculator\ComputerScienceHnd1CgpaCalculator\obj\x86\Debug\ComputerScienceHnd1CgpaCalculator.xml
+C:\Users\Debby\onedrive\documents\visual studio 2010\Projects\ComputerScienceHnd1CgpaCalculator\ComputerScienceHnd1CgpaCalculator\obj\x86\Debug\ComputerScienceHnd1CgpaCalculator.pdb

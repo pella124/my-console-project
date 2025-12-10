@@ -1,0 +1,16 @@
+C:\Users\Debby\AppData\Local\Temporary Projects\NewtonsLawOfGravitation\bin\Debug\NewtonsLawOfGravitation.exe
+C:\Users\Debby\AppData\Local\Temporary Projects\NewtonsLawOfGravitation\bin\Debug\NewtonsLawOfGravitation.pdb
+C:\Users\Debby\AppData\Local\Temporary Projects\NewtonsLawOfGravitation\bin\Debug\NewtonsLawOfGravitation.xml
+C:\Users\Debby\AppData\Local\Temporary Projects\NewtonsLawOfGravitation\obj\x86\Debug\NewtonsLawOfGravitation.Resources.resources
+C:\Users\Debby\AppData\Local\Temporary Projects\NewtonsLawOfGravitation\obj\x86\Debug\NewtonsLawOfGravitation.vbproj.GenerateResource.Cache
+C:\Users\Debby\AppData\Local\Temporary Projects\NewtonsLawOfGravitation\obj\x86\Debug\NewtonsLawOfGravitation.exe
+C:\Users\Debby\AppData\Local\Temporary Projects\NewtonsLawOfGravitation\obj\x86\Debug\NewtonsLawOfGravitation.xml
+C:\Users\Debby\AppData\Local\Temporary Projects\NewtonsLawOfGravitation\obj\x86\Debug\NewtonsLawOfGravitation.pdb
+C:\Users\Debby\onedrive\documents\visual studio 2010\Projects\NewtonsLawOfGravitation\NewtonsLawOfGravitation\obj\x86\Debug\NewtonsLawOfGravitation.exe
+C:\Users\Debby\onedrive\documents\visual studio 2010\Projects\NewtonsLawOfGravitation\NewtonsLawOfGravitation\obj\x86\Debug\NewtonsLawOfGravitation.xml
+C:\Users\Debby\onedrive\documents\visual studio 2010\Projects\NewtonsLawOfGravitation\NewtonsLawOfGravitation\obj\x86\Debug\NewtonsLawOfGravitation.pdb
+C:\Users\Debby\onedrive\documents\visual studio 2010\Projects\NewtonsLawOfGravitation\NewtonsLawOfGravitation\bin\Debug\NewtonsLawOfGravitation.exe
+C:\Users\Debby\onedrive\documents\visual studio 2010\Projects\NewtonsLawOfGravitation\NewtonsLawOfGravitation\bin\Debug\NewtonsLawOfGravitation.pdb
+C:\Users\Debby\onedrive\documents\visual studio 2010\Projects\NewtonsLawOfGravitation\NewtonsLawOfGravitation\bin\Debug\NewtonsLawOfGravitation.xml
+C:\Users\Debby\onedrive\documents\visual studio 2010\Projects\NewtonsLawOfGravitation\NewtonsLawOfGravitation\obj\x86\Debug\NewtonsLawOfGravitation.Resources.resources
+C:\Users\Debby\onedrive\documents\visual studio 2010\Projects\NewtonsLawOfGravitation\NewtonsLawOfGravitation\obj\x86\Debug\NewtonsLawOfGravitation.vbproj.GenerateResource.Cache

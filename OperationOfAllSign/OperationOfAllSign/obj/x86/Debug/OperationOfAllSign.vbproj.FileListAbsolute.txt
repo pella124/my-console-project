@@ -1,0 +1,16 @@
+C:\Users\Debby\AppData\Local\Temporary Projects\OperationOfAllSign\bin\Debug\OperationOfAllSign.exe
+C:\Users\Debby\AppData\Local\Temporary Projects\OperationOfAllSign\bin\Debug\OperationOfAllSign.pdb
+C:\Users\Debby\AppData\Local\Temporary Projects\OperationOfAllSign\bin\Debug\OperationOfAllSign.xml
+C:\Users\Debby\AppData\Local\Temporary Projects\OperationOfAllSign\obj\x86\Debug\OperationOfAllSign.Resources.resources
+C:\Users\Debby\AppData\Local\Temporary Projects\OperationOfAllSign\obj\x86\Debug\OperationOfAllSign.vbproj.GenerateResource.Cache
+C:\Users\Debby\AppData\Local\Temporary Projects\OperationOfAllSign\obj\x86\Debug\OperationOfAllSign.exe
+C:\Users\Debby\AppData\Local\Temporary Projects\OperationOfAllSign\obj\x86\Debug\OperationOfAllSign.xml
+C:\Users\Debby\AppData\Local\Temporary Projects\OperationOfAllSign\obj\x86\Debug\OperationOfAllSign.pdb
+C:\Users\Debby\onedrive\documents\visual studio 2010\Projects\OperationOfAllSign\OperationOfAllSign\obj\x86\Debug\OperationOfAllSign.exe
+C:\Users\Debby\onedrive\documents\visual studio 2010\Projects\OperationOfAllSign\OperationOfAllSign\obj\x86\Debug\OperationOfAllSign.xml
+C:\Users\Debby\onedrive\documents\visual studio 2010\Projects\OperationOfAllSign\OperationOfAllSign\obj\x86\Debug\OperationOfAllSign.pdb
+C:\Users\Debby\onedrive\documents\visual studio 2010\Projects\OperationOfAllSign\OperationOfAllSign\obj\x86\Debug\OperationOfAllSign.Resources.resources
+C:\Users\Debby\onedrive\documents\visual studio 2010\Projects\OperationOfAllSign\OperationOfAllSign\obj\x86\Debug\OperationOfAllSign.vbproj.GenerateResource.Cache
+C:\Users\Debby\onedrive\documents\visual studio 2010\Projects\OperationOfAllSign\OperationOfAllSign\bin\Debug\OperationOfAllSign.exe
+C:\Users\Debby\onedrive\documents\visual studio 2010\Projects\OperationOfAllSign\OperationOfAllSign\bin\Debug\OperationOfAllSign.pdb
+C:\Users\Debby\onedrive\documents\visual studio 2010\Projects\OperationOfAllSign\OperationOfAllSign\bin\Debug\OperationOfAllSign.xml

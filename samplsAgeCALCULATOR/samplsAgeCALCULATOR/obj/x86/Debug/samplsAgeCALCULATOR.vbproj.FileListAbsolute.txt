@@ -1,0 +1,16 @@
+C:\Users\Debby\AppData\Local\Temporary Projects\samplsAgeCALCULATOR\obj\x86\Debug\samplsAgeCALCULATOR.Resources.resources
+C:\Users\Debby\AppData\Local\Temporary Projects\samplsAgeCALCULATOR\obj\x86\Debug\samplsAgeCALCULATOR.vbproj.GenerateResource.Cache
+C:\Users\Debby\AppData\Local\Temporary Projects\samplsAgeCALCULATOR\bin\Debug\samplsAgeCALCULATOR.exe
+C:\Users\Debby\AppData\Local\Temporary Projects\samplsAgeCALCULATOR\bin\Debug\samplsAgeCALCULATOR.pdb
+C:\Users\Debby\AppData\Local\Temporary Projects\samplsAgeCALCULATOR\bin\Debug\samplsAgeCALCULATOR.xml
+C:\Users\Debby\AppData\Local\Temporary Projects\samplsAgeCALCULATOR\obj\x86\Debug\samplsAgeCALCULATOR.exe
+C:\Users\Debby\AppData\Local\Temporary Projects\samplsAgeCALCULATOR\obj\x86\Debug\samplsAgeCALCULATOR.xml
+C:\Users\Debby\AppData\Local\Temporary Projects\samplsAgeCALCULATOR\obj\x86\Debug\samplsAgeCALCULATOR.pdb
+C:\Users\Debby\onedrive\documents\visual studio 2010\Projects\samplsAgeCALCULATOR\samplsAgeCALCULATOR\obj\x86\Debug\samplsAgeCALCULATOR.exe
+C:\Users\Debby\onedrive\documents\visual studio 2010\Projects\samplsAgeCALCULATOR\samplsAgeCALCULATOR\obj\x86\Debug\samplsAgeCALCULATOR.xml
+C:\Users\Debby\onedrive\documents\visual studio 2010\Projects\samplsAgeCALCULATOR\samplsAgeCALCULATOR\obj\x86\Debug\samplsAgeCALCULATOR.pdb
+C:\Users\Debby\onedrive\documents\visual studio 2010\Projects\samplsAgeCALCULATOR\samplsAgeCALCULATOR\bin\Debug\samplsAgeCALCULATOR.exe
+C:\Users\Debby\onedrive\documents\visual studio 2010\Projects\samplsAgeCALCULATOR\samplsAgeCALCULATOR\bin\Debug\samplsAgeCALCULATOR.pdb
+C:\Users\Debby\onedrive\documents\visual studio 2010\Projects\samplsAgeCALCULATOR\samplsAgeCALCULATOR\bin\Debug\samplsAgeCALCULATOR.xml
+C:\Users\Debby\onedrive\documents\visual studio 2010\Projects\samplsAgeCALCULATOR\samplsAgeCALCULATOR\obj\x86\Debug\samplsAgeCALCULATOR.Resources.resources
+C:\Users\Debby\onedrive\documents\visual studio 2010\Projects\samplsAgeCALCULATOR\samplsAgeCALCULATOR\obj\x86\Debug\samplsAgeCALCULATOR.vbproj.GenerateResource.Cache

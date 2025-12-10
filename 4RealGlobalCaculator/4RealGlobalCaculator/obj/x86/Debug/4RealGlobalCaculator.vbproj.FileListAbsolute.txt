@@ -1,0 +1,8 @@
+C:\Users\Debby\onedrive\documents\visual studio 2010\Projects\4RealGlobalCaculator\4RealGlobalCaculator\bin\Debug\4RealGlobalCaculator.exe
+C:\Users\Debby\onedrive\documents\visual studio 2010\Projects\4RealGlobalCaculator\4RealGlobalCaculator\bin\Debug\4RealGlobalCaculator.pdb
+C:\Users\Debby\onedrive\documents\visual studio 2010\Projects\4RealGlobalCaculator\4RealGlobalCaculator\bin\Debug\4RealGlobalCaculator.xml
+C:\Users\Debby\onedrive\documents\visual studio 2010\Projects\4RealGlobalCaculator\4RealGlobalCaculator\obj\x86\Debug\_4RealGlobalCaculator.Resources.resources
+C:\Users\Debby\onedrive\documents\visual studio 2010\Projects\4RealGlobalCaculator\4RealGlobalCaculator\obj\x86\Debug\4RealGlobalCaculator.vbproj.GenerateResource.Cache
+C:\Users\Debby\onedrive\documents\visual studio 2010\Projects\4RealGlobalCaculator\4RealGlobalCaculator\obj\x86\Debug\4RealGlobalCaculator.exe
+C:\Users\Debby\onedrive\documents\visual studio 2010\Projects\4RealGlobalCaculator\4RealGlobalCaculator\obj\x86\Debug\4RealGlobalCaculator.xml
+C:\Users\Debby\onedrive\documents\visual studio 2010\Projects\4RealGlobalCaculator\4RealGlobalCaculator\obj\x86\Debug\4RealGlobalCaculator.pdb

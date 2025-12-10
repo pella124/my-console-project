@@ -1,0 +1,16 @@
+C:\Users\Debby\AppData\Local\Temporary Projects\CgpaCalculator\bin\Debug\CgpaCalculator.exe
+C:\Users\Debby\AppData\Local\Temporary Projects\CgpaCalculator\bin\Debug\CgpaCalculator.pdb
+C:\Users\Debby\AppData\Local\Temporary Projects\CgpaCalculator\bin\Debug\CgpaCalculator.xml
+C:\Users\Debby\AppData\Local\Temporary Projects\CgpaCalculator\obj\x86\Debug\CgpaCalculator.Resources.resources
+C:\Users\Debby\AppData\Local\Temporary Projects\CgpaCalculator\obj\x86\Debug\CgpaCalculator.vbproj.GenerateResource.Cache
+C:\Users\Debby\AppData\Local\Temporary Projects\CgpaCalculator\obj\x86\Debug\CgpaCalculator.exe
+C:\Users\Debby\AppData\Local\Temporary Projects\CgpaCalculator\obj\x86\Debug\CgpaCalculator.xml
+C:\Users\Debby\AppData\Local\Temporary Projects\CgpaCalculator\obj\x86\Debug\CgpaCalculator.pdb
+C:\Users\Debby\onedrive\documents\visual studio 2010\Projects\CgpaCalculator\CgpaCalculator\obj\x86\Debug\CgpaCalculator.exe
+C:\Users\Debby\onedrive\documents\visual studio 2010\Projects\CgpaCalculator\CgpaCalculator\obj\x86\Debug\CgpaCalculator.xml
+C:\Users\Debby\onedrive\documents\visual studio 2010\Projects\CgpaCalculator\CgpaCalculator\obj\x86\Debug\CgpaCalculator.pdb
+C:\Users\Debby\OneDrive\Documents\Visual Studio 2010\Projects\CgpaCalculator\CgpaCalculator\bin\Debug\CgpaCalculator.exe
+C:\Users\Debby\OneDrive\Documents\Visual Studio 2010\Projects\CgpaCalculator\CgpaCalculator\bin\Debug\CgpaCalculator.pdb
+C:\Users\Debby\OneDrive\Documents\Visual Studio 2010\Projects\CgpaCalculator\CgpaCalculator\bin\Debug\CgpaCalculator.xml
+C:\Users\Debby\OneDrive\Documents\Visual Studio 2010\Projects\CgpaCalculator\CgpaCalculator\obj\x86\Debug\CgpaCalculator.Resources.resources
+C:\Users\Debby\OneDrive\Documents\Visual Studio 2010\Projects\CgpaCalculator\CgpaCalculator\obj\x86\Debug\CgpaCalculator.vbproj.GenerateResource.Cache

@@ -1,0 +1,20 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "MapolyComputerScienceHnd2SecondSemester", "MapolyComputerScienceHnd2SecondSemester\MapolyComputerScienceHnd2SecondSemester.vbproj", "{16FE1712-C632-46CF-A046-9EAC1F54333A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x86 = Debug|x86
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{16FE1712-C632-46CF-A046-9EAC1F54333A}.Debug|x86.ActiveCfg = Debug|x86
+		{16FE1712-C632-46CF-A046-9EAC1F54333A}.Debug|x86.Build.0 = Debug|x86
+		{16FE1712-C632-46CF-A046-9EAC1F54333A}.Release|x86.ActiveCfg = Release|x86
+		{16FE1712-C632-46CF-A046-9EAC1F54333A}.Release|x86.Build.0 = Release|x86
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
